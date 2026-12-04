@@ -190,3 +190,6 @@
  .header-search-button{justify-content:flex-start;margin-top:12px;padding:10px 0}
 }
 @media(max-width:600px){.header .menu-toggle{font-size:0;gap:0}.header .menu-toggle span{font-size:24px}.header #navigation{max-height:calc(100dvh - 85px)}}
+
+/* Eight commitments beneath the unchanged hero image. */
+.commitments-section{padding:42px 0 48px;background:#fff}.commitments-section h2{text-align:center;color:var(--navy);font-size:clamp(30px,3vw,42px);margin:0 0 30px}.commitments-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 26px}.commitments-grid li{border-top:3px solid #e7b936;padding-top:14px;min-width:0}.commitment-number{display:block;color:var(--teal);font-size:21px;font-weight:700;line-height:1;margin-bottom:13px;letter-spacing:1px}.commitments-grid h3{font-size:18px;line-height:1.25;letter-spacing:.2px;color:var(--navy);margin:0 0 12px}.commitments-grid p{font-size:15px;line-height:1.6;color:var(--muted);margin:0}@media(max-width:1000px){.commitments-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.commitments-section{padding:32px 0 38px}.commitments-grid{grid-template-columns:1fr;gap:25px}.commitments-grid h3{font-size:19px}}
