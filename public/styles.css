@@ -115,3 +115,10 @@
 @media(max-width:600px){.blended-hero .hero-copy{padding-block:25px}.blended-hero .blended-photo::after{display:none}}
 
 .blended-hero .blended-photo{container-type:size}
+
+/* Display the supplied hero artwork intact at its original aspect ratio. */
+.image-hero{margin:0;padding:0;background:#062b4d;position:relative}
+.image-hero>img{display:block;width:100%;height:auto;max-width:none}
+.hero-image-heading{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.image-hero+.intro{padding-block:45px}
+@media(max-width:600px){.image-hero+.intro{padding-block:35px}}
