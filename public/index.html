@@ -23,11 +23,21 @@
       <a class="brand" href="#top" aria-label="Learner Success Network home"><img src="assets/network-logo.png" width="2172" height="724" alt="The Learner Success Network. Beyond the Dashboard."></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
       <nav id="navigation" aria-label="Main navigation">
-        <a href="#about">About us</a><a href="#work">Proposed priorities</a><a href="#resources">Resources</a><a href="#community">Our community</a>
-        <button class="button button-small" data-connect="join">Join the Network</button>
+        <details class="header-dropdown"><summary>About <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="header-dropdown-menu"><a href="#about">About the Network</a><a href="#beliefs">Our beliefs</a></div></details>
+        <details class="header-dropdown"><summary>Our Work <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="header-dropdown-menu header-work-menu"><p>Five proposed priorities</p><a href="#metrics">Metrics That Matter</a><a href="#compelling-evidence">Compelling Evidence</a><a href="#implementation">Implementation and Maturity</a><a href="#transparency">Beyond the Dashboard</a><a href="#quality-assurance">Evidence Quality Assurance</a></div></details>
+        <details class="header-dropdown"><summary>Resources <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="header-dropdown-menu"><a href="#resources">All starting guides</a><button data-resource="learning">Learner conversation guide</button><button data-resource="evidence">Evidence planning guide</button><button data-resource="design">Team discussion guide</button></div></details>
+        <details class="header-dropdown"><summary>Network <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="header-dropdown-menu"><a href="#community">Our community</a><button data-connect="join">Join the Network</button><button data-connect="contact">Connect with us</button></div></details>
+        <details class="header-dropdown"><summary>Events <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary><div class="header-dropdown-menu"><p>Event information has not been published on this site yet.</p><a href="#connect">Stay connected</a></div></details>
+        <button class="header-news" id="header-news-button">News</button>
+        <button class="button button-small header-join" data-connect="join">Join the Network</button>
+        <button class="button button-small header-contact" data-connect="contact">Contact Us</button>
+        <button class="header-search-button" id="header-search-button" aria-label="Search the homepage"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m15.5 15.5 5 5"/></svg></button>
       </nav>
     </div>
   </header>
+  <dialog id="header-search-dialog" aria-labelledby="header-search-title"><div class="dialog-toolbar"><span class="eyebrow">The Learner Success Network</span><button class="close-dialog" aria-label="Close search">✕</button></div><h2 id="header-search-title">Search the homepage</h2><label class="header-search-label" for="header-search-input">Find a priority, topic, or starting guide</label><input id="header-search-input" type="search" autocomplete="off" placeholder="Try evidence or implementation"><p id="header-search-status" class="header-search-status" role="status"></p><ul id="header-search-results" class="header-search-results"></ul></dialog>
+  <dialog id="header-news-dialog" aria-labelledby="header-news-title"><div class="dialog-toolbar"><span class="eyebrow">Network updates</span><button class="close-dialog" aria-label="Close news">✕</button></div><h2 id="header-news-title">A proposed focus for LSN</h2><p>Explore the five proposed priorities now outlined on this site: Metrics That Matter, Compelling Evidence, Implementation and Maturity, Beyond the Dashboard, and Evidence Quality Assurance.</p><p>These describe a direction for development, not established LSN services.</p><a class="text-link" href="#work" id="header-news-priorities">Explore the proposed priorities</a></dialog>
+
   <main id="main">
     <section class="image-hero" id="top" aria-labelledby="hero-image-title">
       <h1 class="hero-image-heading" id="hero-image-title">Beyond the Dashboard.</h1>

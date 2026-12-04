@@ -3,7 +3,7 @@ const navigation = document.querySelector('#navigation');
 function closeMenu() { navigation.classList.remove('open'); menuButton.setAttribute('aria-expanded', 'false'); }
 menuButton.addEventListener('click', () => { const open = menuButton.getAttribute('aria-expanded') !== 'true'; menuButton.setAttribute('aria-expanded', String(open)); navigation.classList.toggle('open', open); });
 navigation.querySelectorAll('a,button').forEach(item => item.addEventListener('click', closeMenu));
-document.addEventListener('keydown', event => { if (event.key === 'Escape' && navigation.classList.contains('open')) { closeMenu(); menuButton.focus(); } });
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && navigation.classList.contains('open') && !navigation.querySelector('details[open]')) { closeMenu(); menuButton.focus(); } });
 
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 function activateTab(tab, focus = false) {
@@ -53,3 +53,40 @@ document.querySelector('#connect-resources').addEventListener('click', () => clo
 
 document.querySelector('#connect-about').addEventListener('click', () => closeDialog(connectDialog));
 
+
+// Header dropdowns, current updates, and search of existing homepage content.
+const headerDropdowns = [...document.querySelectorAll('.header-dropdown')];
+function closeHeaderDropdowns(except) { headerDropdowns.forEach(item => { if (item !== except) item.open = false; }); }
+headerDropdowns.forEach(item => item.addEventListener('toggle', () => { if (item.open) closeHeaderDropdowns(item); }));
+document.addEventListener('click', event => { if (!event.target.closest('.header-dropdown')) closeHeaderDropdowns(); });
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  const open = headerDropdowns.find(item => item.open);
+  if (open) { event.preventDefault(); open.open = false; open.querySelector('summary').focus(); }
+});
+document.querySelectorAll('.header-dropdown-menu a,.header-dropdown-menu button').forEach(item => item.addEventListener('click', () => closeHeaderDropdowns()));
+const headerSearchDialog = document.querySelector('#header-search-dialog');
+const headerSearchInput = document.querySelector('#header-search-input');
+const headerSearchResults = document.querySelector('#header-search-results');
+const headerSearchStatus = document.querySelector('#header-search-status');
+const headerSearchEntries = [
+  {title:'About the Network',href:'#about',terms:'purpose accountability learning vision'},
+  {title:'Five proposed priorities',href:'#work',terms:'strategic focus roadmap work'},
+  ...[...document.querySelectorAll('.priority-card')].map(card=>({title:card.querySelector('h3').textContent,href:`#${card.id}`,terms:card.textContent})),
+  {title:'Our beliefs',href:'#beliefs',terms:'learning learners thrive evidence responsibility improvement'},
+  {title:'Starting guides',href:'#resources',terms:'resources learner conversation evidence planning team discussion guide'},
+  {title:'Our community',href:'#community',terms:'network educators researchers measurement experts families learners'},
+  {title:'Connect with the Network',href:'#connect',terms:'membership join contact events'}
+];
+function renderHeaderSearch() {
+  const words = headerSearchInput.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+  const matches = headerSearchEntries.filter(entry=>words.every(word=>`${entry.title} ${entry.terms}`.toLocaleLowerCase().includes(word)));
+  headerSearchResults.replaceChildren();
+  matches.forEach(entry=>{const li=document.createElement('li');const link=document.createElement('a');link.href=entry.href;link.textContent=entry.title;link.addEventListener('click',()=>closeDialog(headerSearchDialog));li.append(link);headerSearchResults.append(li);});
+  headerSearchStatus.textContent = matches.length ? `${matches.length} ${matches.length === 1 ? 'match' : 'matches'} on this homepage` : 'No matches on this homepage. Try a broader topic such as evidence or learning.';
+}
+document.querySelector('#header-search-button').addEventListener('click', event=>{headerSearchInput.value='';renderHeaderSearch();openDialog(headerSearchDialog,event.currentTarget);headerSearchInput.focus();});
+headerSearchInput.addEventListener('input',renderHeaderSearch);
+const headerNewsDialog=document.querySelector('#header-news-dialog');
+document.querySelector('#header-news-button').addEventListener('click',event=>openDialog(headerNewsDialog,event.currentTarget));
+document.querySelector('#header-news-priorities').addEventListener('click',()=>closeDialog(headerNewsDialog));
