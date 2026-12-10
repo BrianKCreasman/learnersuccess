@@ -1,0 +1,62 @@
+LEARNER SUCCESS NETWORK
+Proposed indicator library — draft 0.1
+Published December 10, 2026. Technical specification and review required.
+Intended use: local discussion and planning; not a validated measurement instrument.
+No specific open-content license has been designated.
+
+LSN-IND-001: Authentic Demonstrations of Learning
+Domain: Learner Experiences
+Type: Leading indicator
+Definition: Percentage of eligible learners completing a qualifying authentic performance assessment.
+Specification considerations: Define what qualifies as authentic, the eligible population, participation records, reporting period, and exclusions. Participation does not establish mastery.
+
+LSN-IND-002: Meaningful Learner Agency
+Domain: Learner Experiences
+Type: Leading indicator
+Definition: Percentage of learners regularly making and explaining meaningful learning decisions.
+Specification considerations: Define meaningful decisions and frequency; combine appropriate learner reports and evidence of decisions. Examine whose experiences are missing.
+
+LSN-IND-003: Access to Grade-Level Learning
+Domain: Learner Experiences
+Type: Leading indicator
+Definition: Percentage of learners receiving appropriately challenging, grade-level learning opportunities.
+Specification considerations: Specify grade-level expectations, evidence of opportunity, sampling, and accessibility. Access does not establish demonstrated learning.
+
+LSN-IND-004: Evidence-Based Feedback
+Domain: Learner Experiences
+Type: Leading indicator
+Definition: Percentage of learners receiving and using actionable feedback during learning.
+Specification considerations: Define actionable feedback and evidence of learner use; document the eligible population and collection methods.
+
+LSN-IND-005: Academic Growth
+Domain: Learner Outcomes
+Type: Lagging indicator
+Definition: Change in academic performance across an established measurement period.
+Specification considerations: Specify the assessment, scale, comparison period, eligible population, missing data, and appropriate uncertainty.
+
+LSN-IND-006: Demonstrated Academic Mastery
+Domain: Learner Performance
+Type: Lagging indicator
+Definition: Percentage of assessed learners meeting defined academic mastery criteria.
+Specification considerations: Specify mastery criteria, assessment alignment, scoring procedures, and assessed population. Do not generalize beyond appropriate evidence.
+
+LSN-IND-007: Postsecondary Transition
+Domain: Learner Outcomes
+Type: Lagging indicator
+Definition: Percentage of eligible graduates entering documented postsecondary pathways.
+Specification considerations: Specify qualifying pathways, the follow-up period, eligible graduates, verification sources, and missing follow-up data.
+
+LSN-IND-008: Implementation of Shared Commitments
+Domain: Implementation
+Type: Leading indicator
+Definition: Extent to which identified practices are consistently implemented.
+Specification considerations: Specify the practice, observation or review criteria, scope, and consistency expectations. Adoption does not establish quality or impact.
+
+LSN-IND-009: Implementation Readiness
+Domain: Conditions and Capacity
+Type: Leading indicator
+Definition: Evidence of organizational capacity to implement an identified educational commitment.
+Specification considerations: Examine clarity, capacity, planning, and ownership with supporting evidence; retain a multidimensional profile.
+
+Full specification framework: https://www.learnersuccess.org/resources/indicator-specification/
+Research foundations: https://www.learnersuccess.org/research/

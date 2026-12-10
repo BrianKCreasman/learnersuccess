@@ -1,0 +1,8 @@
+{
+  "path": "get-started/readiness",
+  "title": "District Readiness Framework",
+  "subtitle": "A profile of capacity, not a single score.",
+  "desc": "Eight readiness dimensions and an evidence-based district self-reflection.",
+  "body": "Use readiness findings to identify the next step in a locally owned implementation plan. Readiness ratings are preliminary judgments that require supporting evidence.\n\n## District readiness profile\n\n{{readiness}}\n\n[Explore the full implementation roadmap](/get-started/implementation-roadmap/).",
+  "raw": false
+}

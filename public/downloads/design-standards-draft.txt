@@ -1,0 +1,40 @@
+LEARNER SUCCESS NETWORK
+Draft 0.1 — December 10, 2026
+Status: Proposed; independent expert review, field testing, and validation not established.
+Intended use: Discussion, local planning, and technical review. Not for accreditation, ranking, or consequential measurement decisions without appropriate evidence.
+Permissions: No specific open-content license has been designated. Third-party references retain their respective rights.
+
+Resource ID: LSN-DESIGN-STANDARDS-DRAFT
+
+## **National Next-Generation Accountability Design Standards**
+
+| Standard                          | Essential expectation                                                        |
+| --------------------------------- | ---------------------------------------------------------------------------- |
+| **01. Shared purpose**            | Establish a community-informed definition of learner success.                |
+| **02. Learner-centered design**   | Examine what learners experience, learn, and demonstrate.                    |
+| **03. Comprehensive measurement** | Examine multiple dimensions of educational quality.                          |
+| **04. Meaningful indicators**     | Establish measures with clear purposes, definitions, and intended uses.      |
+| **05. Balanced measurement**      | Use complementary leading and lagging indicators.                            |
+| **06. Compelling evidence**       | Support educational claims with relevant, credible, and sufficient evidence. |
+| **07. Implementation quality**    | Distinguish adoption, reach, quality, depth, and sustainability.             |
+| **08. Equity and opportunity**    | Examine differences in access, experiences, and outcomes.                    |
+| **09. Technical quality**         | Establish appropriate validity, reliability, fairness, and precision.        |
+| **10. Community transparency**    | Communicate findings, methods, progress, and limitations.                    |
+| **11. Continuous improvement**    | Translate findings into meaningful improvement actions.                      |
+| **12. Sustainability**            | Maintain organizational capacity and ongoing evaluation.                     |
+
+
+## How to use the standards
+
+Review each expectation with learners, families, educators, and district leaders. Record the current practice, supporting evidence, identified gap, person responsible, and next review date. Use the standards for development, not as an accreditation or ranking tool.
+
+## Review prompts
+
+- What evidence shows this expectation is in place?
+- Whose opportunities or experiences are missing from the evidence?
+- What conclusions can we support, and what remains uncertain?
+- What will change for learners because of this review?
+
+[Return to the full model](/model/).
+
+Research foundations: https://www.learnersuccess.org/research/

@@ -1,0 +1,40 @@
+LEARNER SUCCESS NETWORK
+Draft 0.1 — December 10, 2026
+Status: Proposed; independent expert review, field testing, and validation not established.
+Intended use: Discussion, local planning, and technical review. Not for accreditation, ranking, or consequential measurement decisions without appropriate evidence.
+Permissions: No specific open-content license has been designated. Third-party references retain their respective rights.
+
+Resource ID: LSN-INDICATOR-SPECIFICATION-DRAFT
+
+## **National indicator specification framework**
+
+Every indicator must have a technical specification.
+
+| Specification            | Required information                         |
+| ------------------------ | -------------------------------------------- |
+| Indicator identification | Name, ID, version, and review status         |
+| Purpose                  | Why the indicator matters                    |
+| Construct                | What is being measured                       |
+| Classification           | Measurement domain and indicator type        |
+| Operational definition   | Precisely what qualifies                     |
+| Eligible population      | Who is included or excluded                  |
+| Calculation              | Numerator, denominator, scoring rules        |
+| Evidence requirements    | What supports inclusion                      |
+| Data collection          | Methods, sources, and reporting frequency    |
+| Missing data             | Procedures for incomplete information        |
+| Disaggregation           | Appropriate subgroup reporting               |
+| Quality assurance        | Review, verification, and technical evidence |
+| Interpretation           | Appropriate conclusions                      |
+| Limitations              | Conclusions that are not supported           |
+| Improvement response     | How findings can inform action               |
+
+
+## Complete a technical specification
+
+Document each field in the table before using an indicator for public claims. Define the decision first, then review the calculation, eligible population, missing data, subgroup reporting, and limitations. An illustrative indicator is not ready for consequential use until appropriate technical evidence is available.
+
+[Download the indicator specification worksheet](/public/downloads/indicator-specification-worksheet.txt).
+
+[Browse the nine draft indicator examples](/resources/metrics-that-matter/).
+
+Research foundations: https://www.learnersuccess.org/research/

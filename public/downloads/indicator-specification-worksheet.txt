@@ -1,0 +1,52 @@
+LEARNER SUCCESS NETWORK
+Draft 0.1 — December 10, 2026
+Status: Proposed; independent expert review, field testing, and validation not established.
+Intended use: Discussion, local planning, and technical review. Not for accreditation, ranking, or consequential measurement decisions without appropriate evidence.
+Permissions: No specific open-content license has been designated. Third-party references retain their respective rights.
+
+INDICATOR SPECIFICATION WORKSHEET
+
+Indicator identification:
+______________________________________________________________________
+
+Purpose:
+______________________________________________________________________
+
+Construct:
+______________________________________________________________________
+
+Classification:
+______________________________________________________________________
+
+Operational definition:
+______________________________________________________________________
+
+Eligible population:
+______________________________________________________________________
+
+Calculation:
+______________________________________________________________________
+
+Evidence requirements:
+______________________________________________________________________
+
+Data collection:
+______________________________________________________________________
+
+Missing data:
+______________________________________________________________________
+
+Disaggregation:
+______________________________________________________________________
+
+Quality assurance:
+______________________________________________________________________
+
+Interpretation:
+______________________________________________________________________
+
+Limitations:
+______________________________________________________________________
+
+Improvement response:
+______________________________________________________________________
