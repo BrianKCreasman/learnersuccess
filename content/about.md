@@ -2,6 +2,10 @@ The Learner Success Network is dedicated to advancing a more meaningful, compreh
 
 We believe that understanding educational quality requires more than examining student performance on standardized assessments. It requires understanding the opportunities students receive, the experiences that shape their learning, the knowledge and competencies they demonstrate, and the effectiveness of the systems designed to support their success.
 
+## Who We Serve. How We Help.
+
+We help **schools, districts, and communities** design, implement, evaluate, and continuously improve **next-generation accountability systems** that examine learner experiences, educational opportunities, implementation quality, and demonstrated learner success.
+
 ## Our Vision
 
 Every school and district is guided by meaningful, credible, and community-driven accountability that advances the success of every learner.
